@@ -53,7 +53,7 @@ Then if the response from the captured URL is not nil (is not empty), then log t
 
 
 ### grab_urls()
-This method takes a hash and searches for content, formats it, matches it with regex, check the matched content and return the response, url, and note_type
+This method takes a hash and searches for content, formats it, matches it with regex, checks the matched content and returns the response, url, and note_type
 
 #### Parameters
 1. notes(hash): the content from notes returned from results.
