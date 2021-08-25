@@ -35,8 +35,8 @@ This method retrieves a database query, parses the results and adds them to the 
 
 #### Parameters
 1. query (method): a SQL statement that retrieves data from the ArchivesSpace database.
-2. digital_object (bool): if digital_object is True, then set the identifier, note_type, and the URL is fed directly to check_url() method.
-3. raw_notes (bool): if raw_notes is True, then take the result and parse them, feed it into grab_urls() method, and note_type.
+2. digital_object (bool, optional): if digital_object is True, then set the identifier, note_type, and the URL is fed directly to check_url() method.
+3. raw_notes (bool, optional): if raw_notes is True, then take the result and parse them, feed it into grab_urls() method, and note_type.
 
 #### Returns
 1. note_results (array): a list of results for each captured URL and its http response.
