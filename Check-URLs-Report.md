@@ -76,7 +76,7 @@ This method takes a URL and checks the response. If there was an error with the 
 1. url (str): the url text to determine its response.
 
 #### Code Structure
-Set the URL using URI class, then use `Net::HTTP.get_response(uri)` to get the response, then check if the response is not 200 (successful response), then return response_code. If there is an error retrieving the URL, then assign "Error with URL: #{url}" as response_code.
+Set the URL using URI class, then use `Net::HTTP.get_response(uri)` to get the response, then check if the response is not 200 (successful response), then return response_code. If there is an error retrieving the URL, then return error as "Error with URL: #{url}".
 
 ### resource_notes
 The SQL query to return all notes for every resource in every repository for an ArchivesSpace instance.
