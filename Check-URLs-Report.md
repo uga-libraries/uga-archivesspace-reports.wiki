@@ -56,7 +56,7 @@ Then if the response from the captured URL is not nil (is not empty), then log t
 This method takes a hash and searches for content, formats it, matches it with regex, checks the matched content and returns the response, url, and note_type
 
 #### Parameters
-1. notes(hash): the content from notes returned from results.
+1. notes (hash): the content from notes returned from results.
 
 #### Code Structure
 This method takes a hash and iterates through it checking for 'content' key, grab the value of that key, then format it into a string, removing any newlines or combining multiple notes if it's an array into one string. After formatting the value, then pass it through the match_regex() method to search for and match any URLs found in the formatted notes. If match_regex() returns a result, take the result and assign it to `url_text` to then pass to check_url() method and return the response. After retrieving the response, set the note_type and return an array containing the `url_text`, `url_response`, and `note_type`.
