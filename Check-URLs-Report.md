@@ -63,7 +63,7 @@ This method takes a hash and iterates through it checking for 'content' key, gra
 
 
 ### match_regex()
-This method matches a regular expression to give text and if it matches, returns the match as a string.
+This method checks the input string against a regular expression and if it matches, returns the match as a string.
 
 #### Parameters
 1. text (str): the string passed from grab_urls() method.
